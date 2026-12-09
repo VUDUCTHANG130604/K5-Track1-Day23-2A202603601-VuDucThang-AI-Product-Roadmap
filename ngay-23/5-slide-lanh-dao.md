@@ -6,19 +6,19 @@
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Chạy thử trợ lý đặt vé Zalo cùng tổng đài Đồng Hành với mục tiêu ≥ 97% ca đúng nghiệp vụ và 0 lỗi nghiêm trọng trên 500 ca, rồi quyết định có mở thử Mức 2 vào ngày 90. |
+| 2. Ba việc chính | **Bây giờ** — Chuẩn hóa đầu ra và chặn AI tự xác nhận vé.<br>**Tiếp theo** — Thử trả lời lịch một tuyến và hỏi thông tin còn thiếu.<br>**Sau này** — Mở rộng tra lịch nhiều lựa chọn khi Mức 2 đạt các ngưỡng vận hành. |
+| 3. Cần gì | Trưởng ca, kỹ thuật và hai người soát bộ đề. Đề xuất 8 giờ chuyên gia, tối đa 1 triệu đồng chi phí vận hành đợt thử, lịch tuyến có nguồn và 500 ca có đáp án. |
+| 4. Rủi ro lớn nhất | AI báo khách đã có vé khi nhân viên chưa xác nhận. Trước khi tự gửi, kiểm ít nhất 50 ca dễ xác nhận nhầm. Nếu phát hiện một lỗi nghiêm trọng, tắt tự gửi và quay về Mức 0. |
+| 5. Khi nào xem lại | Ngày 30 kiểm định dạng. Ngày 60 giao bản nội bộ. Ngày 90 xét Mức 2. Khi đổi mô hình, chạy lại cổng của mức đang vận hành. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: [Slide lộ trình cho lãnh đạo (PDF)](slide-lanh-dao.pdf)
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Ngày 60 giao bản Mức 0 và báo cáo kiểm lỗi. Chỉ thử Mức 1 sau khi qua cổng. Ngày 90 quyết định có mở thử Mức 2 dựa trên cổng chất lượng, mức hài lòng và biên quy đổi đo lại ≥ 60%. Chỉ xem xét Mức 3 khi Mức 2 đạt các ngưỡng vận hành và đủ mẫu cho cổng Mức 3. Các ngày tính từ lúc khởi động lộ trình. |
+| Nếu sai thì sao? | Nếu có một lỗi tự đặt, báo giữ chỗ hoặc tự xác nhận vé, trưởng ca tắt tự gửi, lùi về Mức 0 và báo trưởng nhóm sản phẩm ngay. Tại mốc ngày 60, thiếu mẫu hoặc còn lỗi thì giữ Mức 0. Trần chi vận hành đợt thử đề xuất là 1 triệu đồng cho mô hình, hạ tầng và duyệt. Nếu dự báo vượt trần, báo trước khi phát sinh chi phí và thu hẹp đợt thử. |

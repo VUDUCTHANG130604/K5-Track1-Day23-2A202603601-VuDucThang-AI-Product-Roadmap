@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vũ Đức Thắng
+- Mã học viên: 2A202603601
+- Lớp: L3A
+- Sản phẩm AI: Trợ lý đặt vé xe hỗ trợ nhân viên Nhà xe Đồng Hành xử lý tin nhắn Zalo bằng cách xác định yêu cầu, trích thông tin chuyến đi và soạn phản hồi để nhân viên duyệt.
 
 | Nhiệm vụ | File |
 |---|---|

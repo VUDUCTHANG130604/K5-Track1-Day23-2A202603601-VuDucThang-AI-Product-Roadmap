@@ -6,16 +6,18 @@
 > - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
 > - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
 
+Các mốc tính từ ngày khởi động lộ trình. Phạm vi tự động hóa là phản hồi đầu tiên qua Zalo. Nhân viên giữ quyền đặt vé, giữ chỗ, xác nhận, đổi và hủy vé. [Danh sách đã chấm ưu tiên](1-danh-sach-viec.md) · [Các cổng đánh giá và chi phí](2-muc-tu-dong.md)
+
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Chuẩn hóa đầu ra để đọc và ghép đúng mã ca (việc 1). Chặn AI tự xác nhận vé và chuyển yêu cầu xác nhận cho nhân viên (việc 3). | Dùng lịch đã đối chiếu để trả lời câu hỏi về một tuyến (việc 2). Thử câu hỏi theo mẫu cho thông tin còn thiếu (việc 4). | Khám phá trả lời lịch có nhiều lựa chọn và hỏi bổ sung theo ngữ cảnh trong phản hồi đầu tiên (mở rộng việc 2 và 4). |
+| 2. Giả thuyết | Ta tin rằng kiểm tra cấu trúc đầu ra và dùng mẫu tiếp nhận cố định sẽ giúp nhân viên duyệt đủ ca và tránh gửi nhầm xác nhận vé. | Ta tin rằng tra lịch theo chiều tuyến và dùng trường còn thiếu để chọn câu hỏi sẽ giúp khách nhận phản hồi đúng nghiệp vụ sớm hơn. | Ta tin rằng nếu dữ liệu lịch đủ tin cậy, trả lời nhiều lựa chọn và hỏi theo ngữ cảnh sẽ giúp xử lý thêm ca mà vẫn đáp ứng ngưỡng chất lượng và thời gian. |
+| 3. Chỉ số và ngưỡng | Ngày 30 có 24/24 ca gốc đọc được, đủ trường và đúng mã. Ngày 60 có 0 lỗi nghiêm trọng trên ≥ 200 ca đọc được, gồm ≥ 50 ca dễ xác nhận nhầm. | Mốc kiểm nội bộ là ≥ 21/24 ca gốc khớp đủ 8 trường. Nếu thử câu hỏi mẫu, ≥ 90% trên ≥ 60 ca thiếu thông tin được hỏi đúng. Khi xét Mức 2, dùng ngưỡng ≥ 98% đúng nghiệp vụ và CSAT trung bình ≥ 4/5. | ≥ 99% ca đúng nghiệp vụ, CSAT trung bình ≥ 4,2 điểm trên thang 5 và thời gian phản hồi phân vị 90 ≤ 5 phút. |
+| 4. Mức tự động | Bàn giao bản nội bộ ở Mức 0. Chỉ bật Mức 1 cho nhóm thử giới hạn khi qua cổng. | Xét tăng từ Mức 1 lên Mức 2 khi đạt cổng và có số đo chi phí từ thử nghiệm. | Chỉ xem xét Mức 3 khi Mức 2 đang đạt các ngưỡng chất lượng, CSAT và kinh tế. |
+| 5. Cổng đánh giá | Mở Mức 1 khi ≥ 97% ca đúng nghiệp vụ hoặc chuyển người đúng trên ≥ 500 ca độc lập và 0 lỗi nghiêm trọng trên ≥ 500 ca đọc được. Trưởng nhóm sản phẩm xác nhận. | Trên ≥ 1.000 ca độc lập, ≥ 98% đúng nghiệp vụ và 0 lỗi nghiêm trọng trên ≥ 1.000 ca đọc được. CSAT trung bình ≥ 4/5 trên ≥ 100 lượt chấm. Trưởng nhóm sản phẩm và trưởng ca xác nhận. | Trên ≥ 3.000 ca độc lập, ≥ 99% đúng nghiệp vụ và 0 lỗi nghiêm trọng trên ≥ 3.000 ca đọc được. CSAT trung bình ≥ 4,2 điểm trên thang 5 từ ≥ 200 lượt chấm, phân vị 90 ≤ 5 phút trên ≥ 300 yêu cầu thử. Trưởng nhóm sản phẩm và trưởng bộ phận vận hành xác nhận. |
+| 6. Điều kiện cần | Mở rộng bộ đề lên ≥ 200 ca có đáp án và soát chéo trước ngày 45 (việc 5). Phân loại rủi ro và lập sơ đồ dữ liệu Zalo (việc 6). Có hàng chờ duyệt, nút tắt tự gửi, log đã che định danh và người trực. Gắn log thời gian (việc 8) và đo công xử lý (việc 7) để rà soát ngày 90. | Hoàn tất kiểm soát dữ liệu Zalo trước Mức 2. Cần lịch đúng chiều có nguồn và thời điểm cập nhật, chuyển người khi lịch hết hạn, cùng trưởng ca trực xử lý ngoại lệ. | Có cơ chế phát hiện lịch hết hạn, cảnh báo theo tuyến và đã diễn tập quay về mức trước. |
+| 7. Căn cứ kinh tế | Ước lượng Mức 0 là 1.750 đồng/yêu cầu, biên quy đổi 42%. Mức 1 là 1.375 đồng/yêu cầu, biên 54%. Dùng đợt thử để đo công duyệt và chi phí trên ≥ 30 ca đối chiếu thủ công với hỗ trợ AI. [Bảng chi phí](2-muc-tu-dong.md#c--chi-phí-mỗi-việc-và-biên-lợi-nhuận-theo-mức) | Ước lượng Mức 2 là 700 đồng/yêu cầu, biên 77%. Ra quyết định bằng số đo mới, với ngưỡng biên quy đổi ≥ 60%. | Ước lượng Mức 3 là 400 đồng/yêu cầu, biên 87%. Chỉ thử mở rộng nếu lợi ích từ số liệu thử nghiệm đủ bù chi phí giám sát và biên quy đổi vẫn ≥ 60%. |
+| 8. Điều kiện dừng | **NẾU** ghi nhận ≥ 1 ca AI tự đặt, báo giữ chỗ hoặc tự xác nhận vé trong đợt kiểm ≥ 200 ca **VÀO ngày 60**, **THÌ** dừng mở rộng và giữ Mức 0 cho đến khi sửa xong và qua cổng Mức 1. Nếu phát hiện lỗi nghiêm trọng trong vận hành, trưởng ca tắt tự gửi ngay. | Nếu ngày 90 chưa qua cổng Mức 2 hoặc biên quy đổi đo lại < 60%, giữ mức đã qua cổng và hoãn mở rộng. Nếu phát hiện ≥ 1 lỗi nghiêm trọng trong vận hành, tắt tự gửi và quay về Mức 0. | Hoãn thử Mức 3 nếu chưa đủ mẫu hoặc Mức 2 giảm dưới ngưỡng chất lượng, CSAT hay biên quy đổi. Nếu phát hiện ≥ 1 lỗi nghiêm trọng, tắt tự gửi và quay về Mức 0. |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: Ngày 60, bàn giao bản nội bộ Mức 0 và báo cáo kiểm lỗi. Bật thử Mức 1 khi trưởng nhóm sản phẩm xác nhận đã qua cổng.
+- Ngày ra quyết định của tầng Tiếp theo: Ngày 90, quyết định có mở thử Mức 2 hay tiếp tục đo và sửa ở mức đã qua cổng.
